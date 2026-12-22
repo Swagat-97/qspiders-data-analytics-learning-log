@@ -7,6 +7,7 @@ Daily record of what I learn in the Python module: topics covered, mistakes I ma
 
 | Day | Date | Topic |
 |-----|------|-------|
+| 8 | 22 Dec 2026 | Identifiers, data types, int |
 | 7 | 21 Dec 2026 | Shared memory addresses, small integer cache |
 | 6 | 19 Dec 2026 | Multiple variable creation, id(), overwriting |
 | 5 | 18 Dec 2026 | Keywords, variables, memory allocation |
@@ -16,6 +17,15 @@ Daily record of what I learn in the Python module: topics covered, mistakes I ma
 | 1 | 14 Dec 2026 | Programming, types of languages |
 
 ## Daily Log
+
+### Day 8 - 22 Dec 2026
+Topics: identifiers and their rules, data types (single and multiple valued), int
+Mistakes fixed:
+- Python has no length limit on identifiers, it is not 32 characters
+- An identifier is the name of a variable, function, class or module, not only of a stored value
+- A name cannot contain a space anywhere, not only at the start
+- int is a whole number without a decimal point, so 10.0 is a float
+Notes: [PDF](notes/day-08-2026-12-22-identifiers-and-datatypes.pdf)
 
 ### Day 7 - 21 Dec 2026
 Topics: repeated values share an address, a, b, b = 1, 2, 3 and orphan values, small integer cache
