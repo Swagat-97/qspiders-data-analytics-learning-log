@@ -76,4 +76,4 @@ Topics: what programming is, high level, assembly and low level languages
 Notes: [PDF](notes/day-01-2026-12-14-programming-and-language-types.pdf)
 
 ## Full List of Corrections
-All mistakes and fixes in one table: [PDF](notes/corrections-day-01-to-06.pdf)
+All mistakes and fixes in one table: [PDF](notes/corrections-day-01-to-08.pdf)
