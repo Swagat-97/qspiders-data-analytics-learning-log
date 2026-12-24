@@ -18,6 +18,13 @@ Daily record of what I learn in the Python module: topics covered, mistakes I ma
 
 ## Daily Log
 
+### Day 9 - 23 Dec 2026
+Topics: default and non-default values, type(), float, complex, bool
+Mistakes fixed:
+- Python does not assign default values to variables, an unassigned name gives NameError
+- Floats have no small-value cache, but c = a still shares the same object
+Notes: [PDF](notes/day-09-2026-12-23-default-values-float-complex-bool.pdf)
+
 ### Day 8 - 22 Dec 2026
 Topics: identifiers and their rules, data types (single and multiple valued), int
 Mistakes fixed:
