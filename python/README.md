@@ -30,66 +30,82 @@ Daily record of what I learn in the Python module: topics covered, mistakes I ma
 
 ### Day 9 - 23 Dec 2026
 Topics: default and non-default values, type(), float, complex, bool
+
 **Mistakes fixed:**
 - Python does not assign default values to variables, an unassigned name gives NameError
 - Floats have no small-value cache, but c = a still shares the same object
+
 **Notes:** [PDF](notes/day-09-2026-12-23-default-values-float-complex-bool.pdf)
 
 ### Day 8 - 22 Dec 2026
 Topics: identifiers and their rules, data types (single and multiple valued), int
+
 **Mistakes fixed:**
 - Python has no length limit on identifiers, it is not 32 characters
 - An identifier is the name of a variable, function, class or module, not only of a stored value
 - A name cannot contain a space anywhere, not only at the start
 - int is a whole number without a decimal point, so 10.0 is a float
+
 **Notes:** [PDF](notes/day-08-2026-12-22-identifiers-and-datatypes.pdf)
 
 ### Day 7 - 21 Dec 2026
 Topics: repeated values share an address, a, b, b = 1, 2, 3 and orphan values, small integer cache
+
 **Mistakes fixed:**
 - The 0 to 256 rule is not about 1 byte or 8 bits. Python caches the integers -5 to 256 and reuses them
 - 3 in a, b, b = 1, 2, 3 is a new object, it does not reuse the address of 2
 - Test the cache with int("1000"), because the same constant in one cell or file can be shared
+
 **Notes:** [PDF](notes/day-07-2026-12-21-shared-memory-and-int-cache.pdf)
 
 ### Day 6 - 19 Dec 2026
 Topics: multiple variable creation, id() function, data overwriting
+
 **Mistakes fixed:**
 - Number of variables must equal number of values, otherwise ValueError
 - id() returns the object's identity (a large number), not x10 style addresses
 - Overwriting is really rebinding: the name points to a new object
+
 **Notes:** [PDF](notes/day-06-2026-12-19-multiple-variables-and-id.pdf)
 
 ### Day 5 - 18 Dec 2026
 Topics: keyword list, 35 keywords, variables, print(), memory allocation (stack and heap)
+
 **Mistakes fixed:**
 - Module name is lowercase: import keyword, keyword.kwlist
 - Keyword colour is an editor setting, not a Python rule
 - True, False, None can be values but not variable names
+
 **Notes:** [PDF](notes/day-05-2026-12-18-keywords-variables-memory.pdf)
 
 ### Day 4 - 17 Dec 2026
 Topics: keywords, 19-topic Python syllabus overview
+
 **Notes:** [PDF](notes/day-04-2026-12-17-keywords-and-syllabus.pdf)
 
 ### Day 3 - 16 Dec 2026
 Topics: features of Python, static vs dynamic typing
+
 **Mistakes fixed:**
 - Freeware means free of cost, open source means source code is available
 - The interpreter decides the type at run time, not a controller
 - C printf needs a format: printf("%d", c)
+
 **Notes:** [PDF](notes/day-03-2026-12-16-features-of-python.pdf)
 
 ### Day 2 - 15 Dec 2026
 Topics: compiler vs interpreter, lexer, parser, bytecode, PVM, history of Python
+
 **Mistakes fixed:**
 - Parser checks syntax and builds the AST, it does not debug
 - Lexer is a software stage, not a device
 - Python first public release was 1991, not 1992
+
 **Notes:** [PDF](notes/day-02-2026-12-15-translators-and-python-basics.pdf)
 
 ### Day 1 - 14 Dec 2026
 Topics: what programming is, high level, assembly and low level languages
+
 **Notes:** [PDF](notes/day-01-2026-12-14-programming-and-language-types.pdf)
 
 ## Full List of Corrections
