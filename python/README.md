@@ -18,6 +18,16 @@ Daily record of what I learn in the Python module: topics covered, mistakes I ma
 
 ## Daily Log
 
+### Day 10 - 24 Dec 2026
+**Topics:** str data type, single, double and triple quotes, multi-line strings, newline (\n), quotes inside strings, len()
+
+**Mistakes fixed:**
+- len() is a built-in function, not only a string function
+- 'It's' fails because the apostrophe closes the string (SyntaxError)
+- \n counts as one character
+
+**Notes:** [Day 10 PDF](notes/day-10-2026-12-24-strings-len.pdf)
+
 ### Day 9 - 23 Dec 2026
 Topics: default and non-default values, type(), float, complex, bool
 Mistakes fixed:
