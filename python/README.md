@@ -18,6 +18,17 @@ Daily record of what I learn in the Python module: topics covered, mistakes I ma
 
 ## Daily Log
 
+### Day 11 - 25 Dec 2026
+**Topics:** Activity class: revision of languages, translators, Python features, keywords, variables, identifiers
+
+**Mistakes fixed:**
+- Underscore is allowed in identifiers
+- Spaces are not allowed anywhere in an identifier
+- Assembler is the third translator
+- Assembly language needs translation to machine code
+
+**Notes:** [Day 11 PDF](notes/day-11-2026-12-25-activity-revision.pdf)
+
 ### Day 10 - 24 Dec 2026
 **Topics:** str data type, single, double and triple quotes, multi-line strings, newline (\n), quotes inside strings, len()
 
