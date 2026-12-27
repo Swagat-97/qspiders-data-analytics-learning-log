@@ -18,6 +18,13 @@ Daily record of what I learn in the Python module: topics covered, mistakes I ma
 
 ## Daily Log
 
+### Day 12 - 26 Dec 2026
+**Topics:** String indexing, positive indexing (0 to n-1), negative indexing (-1 to -n), IndexError
+
+**Mistakes fixed:** None
+
+**Notes:** [Day 12 PDF](notes/day-12-2026-12-26-indexing.pdf)
+
 ### Day 11 - 25 Dec 2026
 **Topics:** Activity class: revision of languages, translators, Python features, keywords, variables, identifiers
 
