@@ -18,6 +18,16 @@ Daily record of what I learn in the Python module: topics covered, mistakes I ma
 
 ## Daily Log
 
+### Day 13 - 28 Dec 2026
+**Topics:** String memory allocation, mutable vs immutable, dir(), dunder methods, capitalize(), upper()
+
+**Mistakes fixed:**
+- Item assignment on a string raises TypeError
+- dir() returns names of attributes and methods
+- capitalize() also lowercases the remaining characters
+
+**Notes:** [Day 13 PDF](notes/day-13-2026-12-28-strings-methods.pdf)
+
 ### Day 12 - 26 Dec 2026
 **Topics:** String indexing, positive indexing (0 to n-1), negative indexing (-1 to -n), IndexError
 
