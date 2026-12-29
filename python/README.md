@@ -26,14 +26,14 @@ Daily record of what I learn in the Python module: topics covered, mistakes I ma
 - dir() returns names of attributes and methods
 - capitalize() also lowercases the remaining characters
 
-**Notes:** [Day 13 PDF](notes/day-13-2026-12-28-strings-methods.pdf)
+**Notes:** [PDF](notes/day-13-2026-12-28-strings-methods.pdf)
 
 ### Day 12 - 26 Dec 2026
 **Topics:** String indexing, positive indexing (0 to n-1), negative indexing (-1 to -n), IndexError
 
 **Mistakes fixed:** None
 
-**Notes:** [Day 12 PDF](notes/day-12-2026-12-26-indexing.pdf)
+**Notes:** [PDF](notes/day-12-2026-12-26-indexing.pdf)
 
 ### Day 11 - 25 Dec 2026
 **Topics:** Activity class: revision of languages, translators, Python features, keywords, variables, identifiers
@@ -44,7 +44,7 @@ Daily record of what I learn in the Python module: topics covered, mistakes I ma
 - Assembler is the third translator
 - Assembly language needs translation to machine code
 
-**Notes:** [Day 11 PDF](notes/day-11-2026-12-25-activity-revision.pdf)
+**Notes:** [PDF](notes/day-11-2026-12-25-activity-revision.pdf)
 
 ### Day 10 - 24 Dec 2026
 **Topics:** str data type, single, double and triple quotes, multi-line strings, newline (\n), quotes inside strings, len()
@@ -54,7 +54,7 @@ Daily record of what I learn in the Python module: topics covered, mistakes I ma
 - 'It's' fails because the apostrophe closes the string (SyntaxError)
 - \n counts as one character
 
-**Notes:** [Day 10 PDF](notes/day-10-2026-12-24-strings-len.pdf)
+**Notes:** [PDF](notes/day-10-2026-12-24-strings-len.pdf)
 
 ### Day 9 - 23 Dec 2026
 Topics: default and non-default values, type(), float, complex, bool
