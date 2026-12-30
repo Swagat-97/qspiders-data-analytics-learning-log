@@ -18,6 +18,17 @@ Daily record of what I learn in the Python module: topics covered, mistakes I ma
 
 ## Daily Log
 
+### Day 14 - 29 Dec 2026
+**Topics:** lower(), swapcase(), title(), isalpha(), isdigit(), isalnum(), istitle() and edge cases
+
+**Mistakes fixed:**
+- isdigit() needs all characters to be digits
+- isalnum() is True for only letters or only numbers too
+- "123 Hello".istitle() is True
+- title() lowercases the remaining letters
+
+**Notes:** [PDF](notes/day-14-2026-12-29-string-methods.pdf)
+
 ### Day 13 - 28 Dec 2026
 **Topics:** String memory allocation, mutable vs immutable, dir(), dunder methods, capitalize(), upper()
 
